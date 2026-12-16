@@ -638,3 +638,4 @@
 15/12/26 05:04:25 ok full 205 queries, 52 errors, best through 1009, best stopover 1024
 15/12/26 05:34:04 ok quick 8 queries, 2 errors, best through 1009, best stopover 1024
 15/12/26 13:14:12 ok quick 8 queries, 1 errors, best through 1009, best stopover 1241
+16/12/26 01:30:58 RUN FAILED 8/8 queries errored; first: ['DUB-MXP 2026-12-27: Google returned no data block']
